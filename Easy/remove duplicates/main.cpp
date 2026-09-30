@@ -25,15 +25,15 @@ void removeDuplicate(vector<int> v) {
 // Two pointer approach to remove duplicates from a sorted array
 //method 1
 void duplicate(vector<int>& nums) {
-    int index =0;
+    int i =0;
     for (int j = 1; j < nums.size(); j++) {
-        if (nums[index] != nums[j]) {
-            nums[index] = nums[j];
-            index++;
+        if (nums[i] != nums[j]) {
+            nums[i] = nums[j];
+            i++;
         }
     }
         // Resize the array to remove the duplicate elements
-    for (int i = 0; i <= index; i++) {
+    for (int i = 0; i <= i; i++) {
         cout << nums[i] << " " << endl;
     }
 

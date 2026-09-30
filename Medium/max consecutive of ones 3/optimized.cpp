@@ -15,7 +15,6 @@ int longestOnes(vector<int>& nums, int k) {
         while (zeroCount > k) {
             if (nums[left] == 0)
                 zeroCount--;
-
             left++;
         }
 
