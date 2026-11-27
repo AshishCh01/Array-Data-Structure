@@ -36,7 +36,7 @@ int main() {
 //     int n = nums.size();
 //     d %= n;
 //     reverse(arr.begin(), arr.end());         // Step 1: Reverse entire vector
-//     reverse(arr.begin(), arr.begin() + d);   // Step 2: Reverse first k elements
+//     reverse(arr.begin(), arr.begin() + d);   // Step 2: Reverse first d elements
 //     reverse(arr.begin() + d, arr.end());     // Step 3: Reverse remaining elements
 // }
 
